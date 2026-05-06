@@ -4,8 +4,8 @@ import './Gallery.css';
 const Gallery = () => {
   const images = [
     { id: 1, src: '/hero-bg.png', title: 'Bridal Silk' },
-    { id: 2, src: '/hero-bg.png', title: 'Party Wear' },
-    { id: 3, src: '/hero-bg.png', title: 'Traditional Cotton' },
+    { id: 2, src: '/saree1.jpeg', title: 'Party Wear' },
+    { id: 3, src: '/saree2.jpeg', title: 'Traditional Cotton' },
     { id: 4, src: '/hero-bg.png', title: 'Designer Crepe' }
   ];
 
@@ -14,7 +14,7 @@ const Gallery = () => {
       <div className="container">
         <p className="section-subtitle">Portfolio</p>
         <h2 className="section-title">Our Work</h2>
-        
+
         <div className="gallery-grid">
           {images.map(image => (
             <div key={image.id} className="gallery-item">

@@ -7,10 +7,10 @@ const Footer = () => {
       <div className="container">
         <div className="footer-grid">
           <div className="footer-brand">
-            <h2>Elegance</h2>
+            <h2>P-Sqaure Saree</h2>
             <p>Premium saree pre-pleating and draping services for all your special occasions. Look flawless in 5 minutes.</p>
           </div>
-          
+
           <div className="footer-links">
             <h4>Quick Links</h4>
             <ul>
@@ -20,7 +20,7 @@ const Footer = () => {
               <li><a href="#gallery">Portfolio</a></li>
             </ul>
           </div>
-          
+
           <div className="footer-links">
             <h4>Support</h4>
             <ul>
@@ -31,9 +31,9 @@ const Footer = () => {
             </ul>
           </div>
         </div>
-        
+
         <div className="footer-bottom">
-          <p>&copy; {new Date().getFullYear()} Elegance Saree Studio. All rights reserved.</p>
+          <p>&copy; {new Date().getFullYear()} P-Square Saree . All rights reserved.</p>
         </div>
       </div>
     </footer>
