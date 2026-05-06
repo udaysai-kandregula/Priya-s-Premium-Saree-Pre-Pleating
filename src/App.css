@@ -1,0 +1,4 @@
+/* App specific overrides if any */
+html {
+  scroll-behavior: smooth;
+}
