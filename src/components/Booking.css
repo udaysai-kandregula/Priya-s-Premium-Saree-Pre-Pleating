@@ -1,0 +1,129 @@
+.booking {
+  background-color: var(--color-soft-pink);
+}
+
+.booking-container {
+  display: flex;
+  background-color: var(--color-white);
+  border-radius: 20px;
+  overflow: hidden;
+  box-shadow: var(--shadow-lg);
+  max-width: 1000px;
+  margin: 0 auto;
+}
+
+.booking-info {
+  flex: 1;
+  background-color: var(--color-maroon);
+  color: var(--color-white);
+  padding: 4rem 3rem;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.booking-info h3 {
+  color: var(--color-gold);
+  font-size: 2.2rem;
+  margin-bottom: 1rem;
+}
+
+.booking-info p {
+  color: var(--color-cream);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  opacity: 0.9;
+}
+
+.contact-details {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+.contact-item {
+  display: flex;
+  align-items: center;
+  gap: 1rem;
+}
+
+.contact-icon {
+  color: var(--color-gold);
+}
+
+.booking-form {
+  flex: 1.5;
+  padding: 4rem 3rem;
+}
+
+.form-group {
+  margin-bottom: 1.5rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  font-weight: 500;
+  color: var(--color-text-dark);
+}
+
+.form-group input,
+.form-group select {
+  width: 100%;
+  padding: 1rem;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  font-family: var(--font-body);
+  font-size: 1rem;
+  transition: var(--transition-fast);
+}
+
+.whatsapp-cta-container {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  height: 100%;
+}
+
+.whatsapp-cta-container h3 {
+  font-size: 2rem;
+  color: var(--color-maroon);
+  margin-bottom: 1rem;
+}
+
+.whatsapp-cta-container p {
+  color: var(--color-text-dark);
+  font-size: 1.1rem;
+  margin-bottom: 2rem;
+  line-height: 1.6;
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #25D366; /* WhatsApp Green */
+  color: white;
+  padding: 1rem 2rem;
+  border-radius: 50px;
+  font-size: 1.1rem;
+  font-weight: 600;
+  text-transform: none;
+}
+
+.whatsapp-btn:hover {
+  background-color: #128C7E;
+  color: white;
+  box-shadow: 0 4px 15px rgba(37, 211, 102, 0.4);
+}
+
+@media (max-width: 992px) {
+  .booking-container {
+    flex-direction: column;
+  }
+  .booking-info, .booking-form {
+    padding: 3rem 2rem;
+  }
+}
