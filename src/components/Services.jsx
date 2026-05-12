@@ -30,7 +30,7 @@ const Services = () => {
               <li><Check size={18} /> Perfect Box Pleating</li>
               <li><Check size={18} /> Pallu Setting</li>
               <li><Check size={18} /> Ironing Included</li>
-              <li><Check size={18} /> Ready in 6-8 Hours</li>
+              <li><Check size={18} /> Ready in 30-40 minutes</li>
             </ul>
             <a href="#booking" className="btn btn-secondary">Book Now</a>
           </div>

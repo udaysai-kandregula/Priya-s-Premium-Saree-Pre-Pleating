@@ -1,12 +1,15 @@
 import React from 'react';
+import { useNavigate } from 'react-router-dom';
 import './Gallery.css';
 
 const Gallery = () => {
+  const navigate = useNavigate();
+  
   const images = [
-    { id: 1, src: '/hero-bg.png', title: 'Bridal Silk' },
-    { id: 2, src: '/saree1.jpeg', title: 'Party Wear' },
-    { id: 3, src: '/saree2.jpeg', title: 'Traditional Cotton' },
-    { id: 4, src: '/hero-bg.png', title: 'Designer Crepe' }
+    { id: 1, src: '/saree3.jpeg', title: 'Saree Look 1' },
+    { id: 2, src: '/saree1.jpeg', title: 'Saree Look 2'},
+    { id: 3, src: '/saree8.jpeg', title: 'Saree Look 3' },
+    { id: 4, src: '/saree4.jpeg', title: 'Saree Look 4'}
   ];
 
   return (
@@ -24,6 +27,12 @@ const Gallery = () => {
               </div>
             </div>
           ))}
+        </div>
+        
+        <div className="gallery-cta">
+          <button className="btn btn-primary" onClick={() => navigate('/gallery')}>
+            See More
+          </button>
         </div>
       </div>
     </section>

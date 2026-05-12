@@ -7,7 +7,7 @@ const About = () => {
     <section id="about" className="section about">
       <div className="container about-grid">
         <div className="about-image">
-          <img src="/saree2.jpeg" alt="Saree Pre Pleating Process" />
+          <img src="/photo.jpeg" alt="Saree Pre Pleating Process" />
         </div>
         <div className="about-content">
           <p className="section-subtitle">About Our Service</p>

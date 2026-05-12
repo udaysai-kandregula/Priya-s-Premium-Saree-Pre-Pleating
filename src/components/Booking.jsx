@@ -18,11 +18,11 @@ const Booking = () => {
               </div>
               <div className="contact-item">
                 <div className="contact-icon"><Mail size={24} /></div>
-                <div>priya.hk@gmail.com</div>
+                <div>priyahk673@gmail.com</div>
               </div>
               <div className="contact-item">
                 <div className="contact-icon"><MapPin size={24} /></div>
-                <div>manlagire near NIR Vijayawada to Guntur road Andhra Pradesh</div>
+                <div>Rajamundry, Nidadavole,Kovvur and Local Areas</div>
               </div>
             </div>
           </div>

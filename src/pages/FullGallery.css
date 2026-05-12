@@ -1,0 +1,13 @@
+.full-gallery-page {
+  padding-top: 120px; /* Account for navbar */
+  min-height: 100vh;
+}
+
+.full-gallery-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+  gap: 2rem;
+  margin-top: 3rem;
+}
+
+/* We reuse the .gallery-item and .gallery-overlay styles from Gallery.css */
