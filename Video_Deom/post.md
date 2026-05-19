@@ -1,4 +1,3 @@
-## P-Square Saree Project
 🚀 **Excited to share my latest project: A Premium Web Experience for P-Square Saree!** 🥻✨
 
 I recently had the pleasure of designing and developing a high-conversion landing page for a premium saree pre-pleating and styling business. The goal was simple: create an elegant, seamless digital storefront that reflects the beauty of their services and makes booking effortless for their clients.
@@ -20,3 +19,6 @@ This project was a fantastic opportunity to blend aesthetic design with function
 🔗 **Check it out here:** https://priya-s-premium-saree-pre-pleating.vercel.app/
 💻 **GitHub Repo:** https://github.com/udaysai-kandregula/Priya-s-Premium-Saree-Pre-Pleating
 
+Would love to hear your feedback in the comments! What do you think of the color scheme? 🎨
+
+#ReactJS #WebDevelopment #FrontendDeveloper #UIUX #TailwindCSS #FramerMotion #FreelanceDeveloper #WebDesign #Javascript #TechJourney
