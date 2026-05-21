@@ -67,7 +67,7 @@ app.post('/api/visit', (req, res) => {
 app.get('/api/visitors', (req, res) => {
   const authHeader = req.headers['authorization'];
   // Very simple hardcoded password protection
-  if (authHeader !== 'Bearer priya@2025') {
+  if (authHeader !== 'Bearer 12348765') {
     return res.status(401).json({ error: 'Unauthorized access' });
   }
 
